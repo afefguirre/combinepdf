@@ -38,9 +38,9 @@ if [[ "$cheminDesPdf" == "" || "$cheminDesPdfCombines" == "" ]]; then
 	printf "    EQB007 (Ici les fichiers seront nommés : 'EQB007-0', 'EQB007-1', etc.)\n\n"
 
 	printf "Exemples d'utilisation :\n"
-	printf "  - ./combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/\n"
-	printf "  - ./combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 2000\n"
-	printf "  - ./combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 3000 EQB007\n"
+	printf "  - combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/\n"
+	printf "  - combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 2000\n"
+	printf "  - combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 3000 EQB007\n"
 	printf "\n\n"
 
 	exit
