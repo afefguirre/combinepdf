@@ -55,7 +55,8 @@ printf "Chemin du script : '${cheminscript}'.\n\n"
 
 
 # Affichage de la date et de l'heure de démarrage :
-printf "Démarrage du traitement : $(date '+%d/%m/%Y %H:%M:%S').\n"
+dateHeureDebutTraitement=$(date '+%d/%m/%Y à %H:%M:%S')
+printf "Démarrage du traitement : $dateHeureDebutTraitement.\n"
 
 
 # Suppression des anciennes listes :
@@ -116,5 +117,6 @@ rm -rf ${cheminscript}tmp/*.lst
 
 # Affichage de la date et de l'heure de fin :
 printf "\n\n"
-printf "----------------------------------------------------\n"
-printf "Fin du traitement : Le $(date '+%d/%m/%Y %H:%M:%S').\n"
+echo "----------------------------------------------------"
+printf "Début du traitement : Le $dateHeureDebutTraitement.\n"
+printf "Fin du traitement : Le $(date '+%d/%m/%Y à %H:%M:%S').\n"

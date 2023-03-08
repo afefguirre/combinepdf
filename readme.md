@@ -1,22 +1,25 @@
 # Concaténation de plusieurs fichiers PDF
-Il s'agit d'un script à lancer via `gitbash`, et permettant de regrouper une série de fichiers PDF dans un fichier PDF.
+Il s'agit d'un script, à lancer via `gitbash` pour Windows, permettant de regrouper une série de fichiers PDF dans un fichier PDF.
 
-Le script utilise GhostScript version `10.0.0`. En principe il est inutile de l'installer, car il est embarqué dans le projet, dans le dossier `gs/`, en version 64 bits. Dans le cas contraire, il faudra l'installer en se rendant sur le site `https://ghostscript.com/`.
+Le script utilise GhostScript, actuellement en version `10.0.0`. En principe il est inutile de l'installer, car il est embarqué dans le projet, dans le dossier `gs/`, en version 64 bits. Dans le cas contraire, il faudra l'installer en se rendant sur le site `https://ghostscript.com/`.
 
+!> Attention à ne pas ouvrir les fichiers combinés pendant le déroulement du traitement, car ils ne pourraient être modifiés et causeraient des anomalies.
 
 ## Installation
-Après avoir récupéré le projet via un `git clone`, il faudra idéalement ajouter le dossier qui contient le script dans les variables d'environnements :
+Après avoir récupéré le projet via un `git clone`, il faudra idéalement ajouter le dossier qui contient le script dans les variables d'environnements (cf. paragraphe ci-après) :
 ```sh
 cd /c/LeDossierDeVotreChoix/
 git clone git@gitlab.com:groupe-jenome/combinepdf.git
 ```
 
+Le projet contient un dossier `tmp/`, qu'il convient de ne pas supprimer. Il permet de mémoriser, lors du déclenchement du script la liste des fichiers nécessaires au traitement par GhostScript.
+
 ### Variable d'environnement
-Ensuite, pour faciliter l'utilisation sans avoir à retaper le chemin complet vers le script, on peut déclarer le dossier qui le contient dans les variables d'environnement.
+Pour faciliter l'utilisation sans avoir à retaper le chemin complet vers le script, on peut déclarer le dossier qui le contient dans les variables d'environnement.
 
 Aller dans `Panneau de configuration` puis taper `environnement` dans la zone de recherche et cliquer sur `Modifier les variables d'environnement système`. Lorsque la fenêtre s'affiche, cliquer sur le bouton `Variables d'environnement...` et dans le groupe `Variables système` modifier la variable `Path` en double cliquant dessus, puis ajouter le chemin (Dans l'exemple ci-dessus `c:\LeDossierDeVotreChoix\combinepdf\`).
 
-Si l'invite de commande `Git Bash` est déjà ouverte, il faudra la fermer puis la réouvrir afin qu'elle prenne en compte la modification.
+Si la fenêtre de l'invite de commande `Git Bash` est déjà ouverte, il faudra la fermer puis la réouvrir afin qu'elle prenne en compte la modification.
 
 
 ## Paramètres
@@ -30,5 +33,7 @@ Mais voici un exemple :
 combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 300 EQB007
 ```
 
-Ici on demande au script de récupérer tous les PDF contenu dans le dossier `Downloads/` de l'utilisateur, et de réaliser les fusions dans le dossier `PDF_combines/` du disque `C`. On précise aussi que l'on souhaite un maximum de `300` fichiers combinés par fichier de fusion. Les noms des fichiers combinés commenceront par `EQB007` (Ex. : `EQB007-0.pdf`, `EQB007-1.pdf`, etc.)
+!> Attention : Remarquez que les chemins doivent être au format Linux `/c/...` au lieu du format Windows `C:\...`.
+
+Ici on demande au script de récupérer tous les PDF contenus dans le dossier `Downloads/` de l'utilisateur, et de réaliser les fusions dans le dossier `PDF_combines/` du disque `C`. On précise aussi que l'on souhaite un maximum de `300` fichiers combinés par fichier de fusion. Dans cet exemple, les noms des fichiers combinés commenceront par `EQB007` (Ex. : `EQB007-0.pdf`, `EQB007-1.pdf`, etc.)
 
