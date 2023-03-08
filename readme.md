@@ -37,3 +37,24 @@ combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 300 EQB007
 
 Ici on demande au script de récupérer tous les PDF contenus dans le dossier `Downloads/` de l'utilisateur, et de réaliser les fusions dans le dossier `PDF_combines/` du disque `C`. On précise aussi que l'on souhaite un maximum de `300` fichiers combinés par fichier de fusion. Dans cet exemple, les noms des fichiers combinés commenceront par `EQB007` (Ex. : `EQB007-0.pdf`, `EQB007-1.pdf`, etc.)
 
+## Estimations de durée
+À titre d'information, pour 2 000 fichiers sources contenant chacun 1 page, et étant regroupés dans 2 fichiers de 1 000 pages chacun, la durée du traitement sera d'environ 4 minutes.
+
+On peut alors déterminer l'abaque suivant (pour des fichiers combinés contenant 1 000 pages chacun) :
+```
+---------------------------------------------------------------
+-- Pages sources | Durée                                     --
+---------------------------------------------------------------
+-- 1 000         | 240 secondes (soit 4 min.)                --
+---------------------------------------------------------------
+-- 50 000        | 12 000 secondes (soit 200 min. soit 3h30) --
+---------------------------------------------------------------
+-- 100 000       | 24 000 secondes (soit 400 min. soit 7h00) --
+---------------------------------------------------------------
+
+```
+
+?> Mesures effectuées sur un PC avec un processeur 64 bits Intel Core i7 double cœur (9850H CPU @ 2.60 Ghz) et 16 Go de ram, sur Windows 11.
+
+
+
