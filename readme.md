@@ -24,6 +24,9 @@ Si la fenêtre de l'invite de commande `Git Bash` est déjà ouverte, il faudra 
 
 
 ## Utilisation
+
+!> ATTENTION : Les chemins des dossiers et les noms des fichiers à traiter ne doivent pas contenir d'espace. Si c'est le cas, le script va échouer et les fichiers combinés auront des anomalies.
+
 Pour des gros volumes à traiter, il est impératif d'empêcher la mise en veille de l'ordinateur. Ouvrir le `panneau de configuration` et cliquer sur `Options d'alimentation > Modifier les paramètres du mode de gestion de l’alimentation` et choisir :
    - Éteindre l'écran (Sur secteur) : `Jamais`
    - Mettre l'ordinateur en veille (Sur secteur) : `Jamais`
