@@ -26,7 +26,7 @@ if [[ "$cheminDesPdf" == "" || "$cheminDesPdfCombines" == "" ]]; then
 	printf "\n"
 	printf "Liste des paramètres :\n\n"
 	printf "  - Le premier paramètre indique le chemin du dossier où se trouve les fichiers PDF que l'on désire combiner. Ex. :\n"
-	printf "    /C/Users/y.anquetil/Downloads/\n\n"
+	printf "    /C/Users/a.guirre/Downloads/\n\n"
 
 	printf "  - Le deuxième paramètre correspond au chemin du dossier qui contiendra les fichiers une fois combinés. Ex. :\n"
 	printf "    /C/PDF_combines/\n\n"
@@ -38,10 +38,10 @@ if [[ "$cheminDesPdf" == "" || "$cheminDesPdfCombines" == "" ]]; then
 	printf "    EQB007 (Ici les fichiers seront nommés : 'EQB007-0', 'EQB007-1', etc.)\n\n"
 
 	printf "Exemples d'utilisation :\n"
-	printf "  - combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/\n"
-	printf "  - combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 2000\n"
-	printf "  - combinePdf.sh \"/C/Users/y.anquetil/Downloads/\" \"/C/PDF_combines/\" 3000 \"EQB007\"\n"
-	printf "  - combinePdf.sh \"/C/Users/y.anquetil/Downloads/\" \"/C/PDF_combines/\" 3000 \"Mon fichier combiné\"\n"
+	printf "  - combinePdf.sh /C/Users/a.guirre/Downloads/ /C/PDF_combines/\n"
+	printf "  - combinePdf.sh /C/Users/a.guirre/Downloads/ /C/PDF_combines/ 2000\n"
+	printf "  - combinePdf.sh \"/C/Users/a.guirre/Downloads/\" \"/C/PDF_combines/\" 3000 \"EQB007\"\n"
+	printf "  - combinePdf.sh \"/C/Users/a.guirre/Downloads/\" \"/C/PDF_combines/\" 3000 \"Mon fichier combiné\"\n"
 	printf "\n\n"
 
 	exit

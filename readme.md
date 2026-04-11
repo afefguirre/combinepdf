@@ -45,7 +45,7 @@ Pour connaître le liste des paramètres, il suffit de lancer le script directem
 
 Mais voici un exemple avec passage de paramètres :
 ```sh
-combinePdf.sh /C/Users/y.anquetil/Downloads/ /C/PDF_combines/ 300 EQB007
+combinePdf.sh /C/Users/a.guirre/Downloads/ /C/PDF_combines/ 300 EQB007
 ```
 
 !> Attention : Remarquez que les chemins doivent être au format Linux `/c/...` au lieu du format Windows `C:\...`.
